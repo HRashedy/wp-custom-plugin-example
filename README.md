@@ -1,23 +1,31 @@
-# wp-custom-plugin-example
-Custom WordPress plugin demonstrating CPT, REST API, and ACF integration
-# WP Courses Plugin
+# WP Custom Plugin Example
 
-Custom WordPress plugin demonstrating real-world development skills.
+A custom WordPress plugin built to demonstrate real-world development skills beyond page builders.
 
-## Features
+## 🔧 Features
 - Custom Post Type (Courses)
-- REST API endpoint
-- External API integration
+- REST API endpoint integration
+- External API fetch
 - ACF custom fields (price, duration)
+- Clean and scalable code structure
 
-## API Endpoint
+## 🚀 Use Case
+This plugin simulates a course management system where admins can:
+- Add courses
+- Attach custom metadata
+- Retrieve external data via API
+
+## 📡 API Endpoint
 /wp-json/wcp/v1/data
 
-## Tech Stack
+## 🛠 Tech Stack
 - WordPress
-- PHP
+- PHP (OOP practices)
 - REST API
 - ACF
 
-## Author
+## 📸 Screenshots
+(Add screenshots from WordPress dashboard here)
+
+## 👨‍💻 Author
 Hesham Ali
